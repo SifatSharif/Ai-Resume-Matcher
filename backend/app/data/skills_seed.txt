@@ -1,0 +1,20 @@
+python
+fastapi
+docker
+mongodb
+postgresql
+sql
+javascript
+typescript
+react
+next.js
+node.js
+aws
+git
+linux
+scikit-learn
+pandas
+numpy
+sentence transformers
+nlp
+rest api
